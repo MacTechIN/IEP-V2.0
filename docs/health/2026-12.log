@@ -18,3 +18,8 @@
   느림: auth 4105ms
   web: index-BQiBvtZo.js
   analysis: 24h 미팅 0 · 실패 0
+2026-12-04 23:44  DOWN  web=256ms api=152ms stream=FAIL auth=3758ms db=1406ms transcribe=ok analysis=ok
+  실패: stream(Failed to parse URL from /health)
+  느림: auth 3758ms
+  web: index-BQiBvtZo.js
+  analysis: 24h 미팅 0 · 실패 0
